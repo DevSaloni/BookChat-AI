@@ -1,0 +1,33 @@
+# Core LangChain framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ChromaDB vector database
+chromadb
+langchain-chroma
+
+# LLM integrations: Google Gemini and Groq
+langchain-google-genai
+langchain-groq
+
+# Embeddings (optional: for local Hugging Face embedding models)
+langchain-huggingface
+sentence-transformers
+
+# Environment variables
+python-dotenv
+
+# Document loading
+pypdf
+docx2txt
+beautifulsoup4
+requests
+
+# Streamlit UI
+streamlit
+
+# Optional retrieval and token utilities
+rank-bm25
+tiktoken
